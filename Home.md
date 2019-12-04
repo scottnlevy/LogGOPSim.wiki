@@ -1,0 +1,1 @@
+This repository is a fork of the original LogGOPSim repository managed by the [Scalable Parallel Computing Laboratory](https://spcl.inf.ethz.ch/) at ETH Zurich.  The original repository can be found at: [github.com/spcl/LogGOPSim](https://github.com/spcl/LogGOPSim).
