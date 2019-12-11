@@ -14,4 +14,9 @@ Prerequisites:
     * Fairly standard autotools build; instructions are available in `README.md`
 
 * GENGETOPT
-    * 
+    * `git://git.savannah.gnu.org/gengetopt.git` (`git checkout tags/<release number>`)
+    * Build instructions are available in `INSTALL` and `NOTES` 
+
+* SCHEDGEN
+    * tarball at: `https://htor.inf.ethz.ch/research/LogGOPSim/Schedgen-1.1.tgz`
+    * Untar and `make`
